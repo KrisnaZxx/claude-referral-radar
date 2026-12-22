@@ -1,0 +1,7 @@
+.env
+data/state.json
+data/state.json.corrupt-*
+data/state.json.*.tmp
+data/bot-offset.json
+data/scan.lock
+node_modules/

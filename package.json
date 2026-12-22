@@ -1,0 +1,17 @@
+{
+  "name": "claude-referral-radar",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Scrape kode referral Claude dari sumber publik, validasi lewat endpoint resmi, lalu kirim yang valid ke Telegram.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "scan": "node src/cli.js scan",
+    "watch": "node src/cli.js watch",
+    "bot": "node src/cli.js bot",
+    "check": "node src/cli.js check",
+    "test": "node --test"
+  }
+}

@@ -1,0 +1,13 @@
+# Kode atau link referral manual, satu per baris.
+# Baris yang diawali # adalah komentar.
+#
+# Kode di sini diprioritaskan jika kode yang sama juga ditemukan saat scrape.
+# Kandidat utama biasanya sudah didapat otomatis dari data/sources.txt.
+#
+# Contoh format yang diterima:
+# 4DDPjgLybQ
+# https://claude.ai/referral/4DDPjgLybQ
+# https://claude.ai/refferal/4DDPjgLybQ   (ejaan "refferal" tetap dikenali)
+#
+# Catatan: kode yang sudah diklaim / kedaluwarsa akan ditolak oleh API validasi
+# (is_valid: false) dan tidak dikirim ke Telegram.
